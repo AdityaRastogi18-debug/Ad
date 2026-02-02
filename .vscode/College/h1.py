@@ -1,0 +1,5 @@
+p,r,t = input("Enter principal, rate and time in order ").split()
+p = float(p)
+r = float(r)
+t = float(t)
+print("Simple interest is ",p*r*t/100.0)
